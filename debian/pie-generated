@@ -1,0 +1,6 @@
+debian/build/obj/locale/*/LC_COLLATE
+debian/build/obj/locale/*/LC_CTYPE
+debian/build/obj/locale/*/LC_MESSAGES/LC_MESSAGES
+debian/build/obj/locale/*/LC_MONETARY
+debian/build/obj/locale/*/LC_NUMERIC
+debian/build/obj/locale/*/LC_TIME

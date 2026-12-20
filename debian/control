@@ -1,0 +1,18 @@
+Source: locales
+Section: localization
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.3), pietoolchain-sdk (>= 0.3.1), bison, python3:native
+Standards-Version: 4.7.4
+Homepage: https://github.com/blueberrypieos/locales
+Vcs-Git: https://github.com/blueberrypieos/locales.git
+Vcs-Browser: https://github.com/blueberrypieos/locales
+Rules-Requires-Root: no
+
+Package: locales
+Architecture: darwin-arm64
+Description: locale data for the C library
+ The character types, collation, number, money, time and message
+ formats of 194 locales in /usr/share/locale, among them C.UTF-8 and
+ en_US.UTF-8, made from FreeBSD's locale definitions. UTF-8 is also a
+ name for C.UTF-8's character types.

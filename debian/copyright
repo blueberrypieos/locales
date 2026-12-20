@@ -1,0 +1,740 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: locales
+Source: https://github.com/blueberrypieos/locales
+ https://github.com/freebsd/freebsd-src (tag release/15.1.0-p8, commit 3eb35a58c777061124012cd868fda7e47771c022, src/freebsd-src/)
+ https://github.com/apple-oss-distributions/adv_cmds (tag adv_cmds-237, commit 6bed8737a34dbb54782a18f47dccf933a9967a12, src/adv_cmds/)
+Files-Excluded: .github/* .gitmodules README.md src/*
+Files-Included:
+ src/adv_cmds/localedef/charmap.c
+ src/adv_cmds/localedef/collate.c
+ src/adv_cmds/localedef/ctype.c
+ src/adv_cmds/localedef/libc/collate.h
+ src/adv_cmds/localedef/libc/lmessages.h
+ src/adv_cmds/localedef/libc/lmonetary.h
+ src/adv_cmds/localedef/libc/lnumeric.h
+ src/adv_cmds/localedef/libc/runefile.h
+ src/adv_cmds/localedef/libc/setlocale.h
+ src/adv_cmds/localedef/libc/timelocal.h
+ src/adv_cmds/localedef/localedef.c
+ src/adv_cmds/localedef/localedef.h
+ src/adv_cmds/localedef/messages.c
+ src/adv_cmds/localedef/monetary.c
+ src/adv_cmds/localedef/numeric.c
+ src/adv_cmds/localedef/parser.y
+ src/adv_cmds/localedef/scanner.c
+ src/adv_cmds/localedef/sys/tree.h
+ src/adv_cmds/localedef/time.c
+ src/adv_cmds/localedef/wide.c
+ src/freebsd-src/COPYRIGHT
+ src/freebsd-src/share/colldef/af_ZA.ISO8859-1.src
+ src/freebsd-src/share/colldef/be_BY.ISO8859-5.src
+ src/freebsd-src/share/colldef/ca_IT.ISO8859-15.src
+ src/freebsd-src/share/colldef/cs_CZ.ISO8859-2.src
+ src/freebsd-src/share/colldef/da_DK.ISO8859-15.src
+ src/freebsd-src/share/colldef/da_DK.ISO8859-1.src
+ src/freebsd-src/share/colldef/el_GR.ISO8859-7.src
+ src/freebsd-src/share/colldef/es_MX.ISO8859-1.src
+ src/freebsd-src/share/colldef/et_EE.ISO8859-15.src
+ src/freebsd-src/share/colldef/fi_FI.ISO8859-15.src
+ src/freebsd-src/share/colldef/fr_CA.ISO8859-15.src
+ src/freebsd-src/share/colldef/hr_HR.ISO8859-2.src
+ src/freebsd-src/share/colldef/hu_HU.ISO8859-2.src
+ src/freebsd-src/share/colldef/hy_AM.ARMSCII-8.src
+ src/freebsd-src/share/colldef/is_IS.ISO8859-15.src
+ src/freebsd-src/share/colldef/ja_JP.eucJP.src
+ src/freebsd-src/share/colldef/ja_JP.SJIS.src
+ src/freebsd-src/share/colldef/ko_KR.eucKR.src
+ src/freebsd-src/share/colldef/lt_LT.ISO8859-13.src
+ src/freebsd-src/share/colldef/lv_LV.ISO8859-13.src
+ src/freebsd-src/share/colldef/Makefile
+ src/freebsd-src/share/colldef/nb_NO.ISO8859-15.src
+ src/freebsd-src/share/colldef/nb_NO.ISO8859-1.src
+ src/freebsd-src/share/colldef/nn_NO.ISO8859-15.src
+ src/freebsd-src/share/colldef/nn_NO.ISO8859-1.src
+ src/freebsd-src/share/colldef/pl_PL.ISO8859-2.src
+ src/freebsd-src/share/colldef/pt_PT.ISO8859-15.src
+ src/freebsd-src/share/colldef/ro_RO.ISO8859-2.src
+ src/freebsd-src/share/colldef/ru_RU.KOI8-R.src
+ src/freebsd-src/share/colldef/sk_SK.ISO8859-2.src
+ src/freebsd-src/share/colldef/sl_SI.ISO8859-2.src
+ src/freebsd-src/share/colldef/sr_RS.ISO8859-2.src
+ src/freebsd-src/share/colldef/sr_RS.ISO8859-5.src
+ src/freebsd-src/share/colldef/sv_SE.ISO8859-15.src
+ src/freebsd-src/share/colldef/tr_TR.ISO8859-9.src
+ src/freebsd-src/share/colldef/uk_UA.KOI8-U.src
+ src/freebsd-src/share/colldef_unicode/af_ZA.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/am_ET.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/ar_SA.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/be_BY.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/ca_AD.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/cs_CZ.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/da_DK.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/el_GR.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/en_US.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/es_MX.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/et_EE.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/fa_AF.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/fa_IR.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/fi_FI.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/fr_CA.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/he_IL.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/hi_IN.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/hu_HU.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/hy_AM.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/is_IS.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/ja_JP.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/kk_KZ.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/ko_KR.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/lt_LT.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/lv_LV.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/Makefile
+ src/freebsd-src/share/colldef_unicode/nn_NO.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/pl_PL.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/ro_RO.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/ru_RU.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/se_NO.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/sk_SK.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/sl_SI.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/sr_RS.UTF-8@latin.src
+ src/freebsd-src/share/colldef_unicode/sr_RS.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/sv_SE.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/tr_TR.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/uk_UA.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/zh_CN.UTF-8.src
+ src/freebsd-src/share/colldef_unicode/zh_TW.UTF-8.src
+ src/freebsd-src/share/colldef/zh_CN.eucCN.src
+ src/freebsd-src/share/colldef/zh_CN.GB18030.src
+ src/freebsd-src/share/colldef/zh_CN.GB2312.src
+ src/freebsd-src/share/colldef/zh_CN.GBK.src
+ src/freebsd-src/share/colldef/zh_TW.Big5.src
+ src/freebsd-src/share/ctypedef/be_BY.CP1131.src
+ src/freebsd-src/share/ctypedef/ca_IT.ISO8859-1.src
+ src/freebsd-src/share/ctypedef/C.UTF-8.src
+ src/freebsd-src/share/ctypedef/el_GR.ISO8859-7.src
+ src/freebsd-src/share/ctypedef/en_US.ISO8859-1.src
+ src/freebsd-src/share/ctypedef/hy_AM.ARMSCII-8.src
+ src/freebsd-src/share/ctypedef/ja_JP.eucJP.src
+ src/freebsd-src/share/ctypedef/ko_KR.eucKR.src
+ src/freebsd-src/share/ctypedef/Makefile
+ src/freebsd-src/share/ctypedef/uk_UA.CP1251.src
+ src/freebsd-src/share/ctypedef/zh_CN.eucCN.src
+ src/freebsd-src/share/ctypedef/zh_TW.Big5.src
+ src/freebsd-src/share/monetdef/be_BY.CP1131.src
+ src/freebsd-src/share/monetdef/be_BY.ISO8859-5.src
+ src/freebsd-src/share/monetdef/bg_BG.CP1251.src
+ src/freebsd-src/share/monetdef/cs_CZ.ISO8859-2.src
+ src/freebsd-src/share/monetdef/da_DK.ISO8859-15.src
+ src/freebsd-src/share/monetdef/en_AU.US-ASCII.src
+ src/freebsd-src/share/monetdef/en_CA.US-ASCII.src
+ src/freebsd-src/share/monetdef/en_GB.ISO8859-15.src
+ src/freebsd-src/share/monetdef/en_GB.US-ASCII.src
+ src/freebsd-src/share/monetdef/en_HK.ISO8859-1.src
+ src/freebsd-src/share/monetdef/en_IE.ISO8859-15.src
+ src/freebsd-src/share/monetdef/en_IE.ISO8859-1.src
+ src/freebsd-src/share/monetdef/en_NZ.US-ASCII.src
+ src/freebsd-src/share/monetdef/en_SG.ISO8859-1.src
+ src/freebsd-src/share/monetdef/en_US.US-ASCII.src
+ src/freebsd-src/share/monetdef/en_ZA.ISO8859-15.src
+ src/freebsd-src/share/monetdef/en_ZA.US-ASCII.src
+ src/freebsd-src/share/monetdef/es_AR.ISO8859-1.src
+ src/freebsd-src/share/monetdef/es_MX.ISO8859-1.src
+ src/freebsd-src/share/monetdef/fr_CA.ISO8859-15.src
+ src/freebsd-src/share/monetdef/fr_CH.ISO8859-15.src
+ src/freebsd-src/share/monetdef/hr_HR.ISO8859-2.src
+ src/freebsd-src/share/monetdef/hu_HU.ISO8859-2.src
+ src/freebsd-src/share/monetdef/hy_AM.ARMSCII-8.src
+ src/freebsd-src/share/monetdef/is_IS.ISO8859-15.src
+ src/freebsd-src/share/monetdef/it_CH.ISO8859-15.src
+ src/freebsd-src/share/monetdef/it_IT.ISO8859-15.src
+ src/freebsd-src/share/monetdef/ja_JP.eucJP.src
+ src/freebsd-src/share/monetdef/ja_JP.SJIS.src
+ src/freebsd-src/share/monetdef/ko_KR.eucKR.src
+ src/freebsd-src/share/monetdef/Makefile
+ src/freebsd-src/share/monetdef/nb_NO.ISO8859-15.src
+ src/freebsd-src/share/monetdef/nl_BE.ISO8859-15.src
+ src/freebsd-src/share/monetdef/nl_BE.ISO8859-1.src
+ src/freebsd-src/share/monetdef/nl_NL.ISO8859-15.src
+ src/freebsd-src/share/monetdef/nl_NL.ISO8859-1.src
+ src/freebsd-src/share/monetdef/nn_NO.ISO8859-15.src
+ src/freebsd-src/share/monetdef/pl_PL.ISO8859-2.src
+ src/freebsd-src/share/monetdef/pt_BR.ISO8859-1.src
+ src/freebsd-src/share/monetdef/ro_RO.ISO8859-2.src
+ src/freebsd-src/share/monetdef/ru_RU.CP866.src
+ src/freebsd-src/share/monetdef/ru_RU.ISO8859-5.src
+ src/freebsd-src/share/monetdef/ru_RU.KOI8-R.src
+ src/freebsd-src/share/monetdef/sl_SI.ISO8859-2.src
+ src/freebsd-src/share/monetdef/sr_RS.ISO8859-2.src
+ src/freebsd-src/share/monetdef/sv_FI.ISO8859-15.src
+ src/freebsd-src/share/monetdef/sv_FI.ISO8859-1.src
+ src/freebsd-src/share/monetdef/sv_SE.ISO8859-15.src
+ src/freebsd-src/share/monetdef/tr_TR.ISO8859-9.src
+ src/freebsd-src/share/monetdef/uk_UA.CP1251.src
+ src/freebsd-src/share/monetdef/uk_UA.ISO8859-5.src
+ src/freebsd-src/share/monetdef/uk_UA.KOI8-U.src
+ src/freebsd-src/share/monetdef_unicode/am_ET.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ar_AE.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ar_EG.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ar_JO.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ar_MA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ar_QA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ar_SA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/be_BY.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/cs_CZ.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/da_DK.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/de_AT.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_AU.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_CA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_GB.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_NZ.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_PH.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_SG.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_US.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/en_ZA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/es_AR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/es_CR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/es_MX.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/fa_AF.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/fa_IR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/fr_CA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/fr_CH.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/fr_FR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ga_IE.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/he_IL.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/hi_IN.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/hu_HU.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/hy_AM.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/is_IS.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/it_CH.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/it_IT.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ja_JP.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/kk_KZ.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ko_KR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/Makefile
+ src/freebsd-src/share/monetdef_unicode/mn_MN.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/nl_NL.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/pl_PL.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/pt_BR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ro_RO.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/ru_RU.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/se_NO.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/sk_SK.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/sl_SI.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/sr_RS.UTF-8@latin.src
+ src/freebsd-src/share/monetdef_unicode/sv_FI.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/sv_SE.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/tr_TR.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/uk_UA.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/zh_CN.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/zh_HK.UTF-8.src
+ src/freebsd-src/share/monetdef_unicode/zh_TW.UTF-8.src
+ src/freebsd-src/share/monetdef/zh_CN.eucCN.src
+ src/freebsd-src/share/monetdef/zh_CN.GB2312.src
+ src/freebsd-src/share/monetdef/zh_CN.GBK.src
+ src/freebsd-src/share/monetdef/zh_TW.Big5.src
+ src/freebsd-src/share/msgdef/be_BY.CP1131.src
+ src/freebsd-src/share/msgdef/be_BY.CP1251.src
+ src/freebsd-src/share/msgdef/be_BY.ISO8859-5.src
+ src/freebsd-src/share/msgdef/bg_BG.CP1251.src
+ src/freebsd-src/share/msgdef/cs_CZ.ISO8859-2.src
+ src/freebsd-src/share/msgdef/de_DE.ISO8859-15.src
+ src/freebsd-src/share/msgdef/el_GR.ISO8859-7.src
+ src/freebsd-src/share/msgdef/en_US.US-ASCII.src
+ src/freebsd-src/share/msgdef/es_MX.ISO8859-1.src
+ src/freebsd-src/share/msgdef/et_EE.ISO8859-15.src
+ src/freebsd-src/share/msgdef/eu_ES.ISO8859-15.src
+ src/freebsd-src/share/msgdef/fi_FI.ISO8859-15.src
+ src/freebsd-src/share/msgdef/fr_FR.ISO8859-15.src
+ src/freebsd-src/share/msgdef/hu_HU.ISO8859-2.src
+ src/freebsd-src/share/msgdef/hy_AM.ARMSCII-8.src
+ src/freebsd-src/share/msgdef/is_IS.ISO8859-15.src
+ src/freebsd-src/share/msgdef/it_IT.ISO8859-15.src
+ src/freebsd-src/share/msgdef/ja_JP.eucJP.src
+ src/freebsd-src/share/msgdef/ja_JP.SJIS.src
+ src/freebsd-src/share/msgdef/ko_KR.eucKR.src
+ src/freebsd-src/share/msgdef/lt_LT.ISO8859-13.src
+ src/freebsd-src/share/msgdef/lv_LV.ISO8859-13.src
+ src/freebsd-src/share/msgdef/Makefile
+ src/freebsd-src/share/msgdef/nb_NO.ISO8859-15.src
+ src/freebsd-src/share/msgdef/nl_NL.ISO8859-15.src
+ src/freebsd-src/share/msgdef/nn_NO.ISO8859-15.src
+ src/freebsd-src/share/msgdef/pl_PL.ISO8859-2.src
+ src/freebsd-src/share/msgdef/pt_PT.ISO8859-15.src
+ src/freebsd-src/share/msgdef/ro_RO.ISO8859-2.src
+ src/freebsd-src/share/msgdef/ru_RU.CP1251.src
+ src/freebsd-src/share/msgdef/ru_RU.CP866.src
+ src/freebsd-src/share/msgdef/ru_RU.ISO8859-5.src
+ src/freebsd-src/share/msgdef/ru_RU.KOI8-R.src
+ src/freebsd-src/share/msgdef/sk_SK.ISO8859-2.src
+ src/freebsd-src/share/msgdef/sl_SI.ISO8859-2.src
+ src/freebsd-src/share/msgdef/sr_RS.ISO8859-5.src
+ src/freebsd-src/share/msgdef/sv_SE.ISO8859-15.src
+ src/freebsd-src/share/msgdef/tr_TR.ISO8859-9.src
+ src/freebsd-src/share/msgdef/uk_UA.CP1251.src
+ src/freebsd-src/share/msgdef/uk_UA.ISO8859-5.src
+ src/freebsd-src/share/msgdef/uk_UA.KOI8-U.src
+ src/freebsd-src/share/msgdef_unicode/am_ET.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/ar_SA.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/be_BY.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/cs_CZ.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/de_DE.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/el_GR.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/en_US.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/es_MX.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/et_EE.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/eu_ES.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/fa_IR.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/fi_FI.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/fr_FR.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/ga_IE.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/he_IL.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/hi_IN.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/hu_HU.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/hy_AM.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/is_IS.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/it_IT.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/ja_JP.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/kk_KZ.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/ko_KR.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/lt_LT.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/lv_LV.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/Makefile
+ src/freebsd-src/share/msgdef_unicode/mn_MN.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/nb_NO.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/nl_NL.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/nn_NO.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/pl_PL.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/pt_PT.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/ro_RO.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/ru_RU.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/se_NO.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/sk_SK.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/sr_RS.UTF-8@latin.src
+ src/freebsd-src/share/msgdef_unicode/sr_RS.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/sv_SE.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/tr_TR.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/uk_UA.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/zh_CN.UTF-8.src
+ src/freebsd-src/share/msgdef_unicode/zh_TW.UTF-8.src
+ src/freebsd-src/share/msgdef/zh_CN.GB2312.src
+ src/freebsd-src/share/msgdef/zh_CN.GBK.src
+ src/freebsd-src/share/msgdef/zh_TW.Big5.src
+ src/freebsd-src/share/numericdef/en_US.US-ASCII.src
+ src/freebsd-src/share/numericdef/en_ZA.US-ASCII.src
+ src/freebsd-src/share/numericdef/it_CH.ISO8859-15.src
+ src/freebsd-src/share/numericdef/Makefile
+ src/freebsd-src/share/numericdef/ru_RU.CP866.src
+ src/freebsd-src/share/numericdef/tr_TR.ISO8859-9.src
+ src/freebsd-src/share/numericdef/uk_UA.ISO8859-5.src
+ src/freebsd-src/share/numericdef/uk_UA.KOI8-U.src
+ src/freebsd-src/share/numericdef_unicode/en_US.UTF-8.src
+ src/freebsd-src/share/numericdef_unicode/fa_IR.UTF-8.src
+ src/freebsd-src/share/numericdef_unicode/fr_FR.UTF-8.src
+ src/freebsd-src/share/numericdef_unicode/hi_IN.UTF-8.src
+ src/freebsd-src/share/numericdef_unicode/it_CH.UTF-8.src
+ src/freebsd-src/share/numericdef_unicode/Makefile
+ src/freebsd-src/share/numericdef_unicode/tr_TR.UTF-8.src
+ src/freebsd-src/share/numericdef_unicode/uk_UA.UTF-8.src
+ src/freebsd-src/share/numericdef/zh_CN.eucCN.src
+ src/freebsd-src/share/numericdef/zh_CN.GB2312.src
+ src/freebsd-src/share/timedef/af_ZA.UTF-8.src
+ src/freebsd-src/share/timedef/am_ET.UTF-8.src
+ src/freebsd-src/share/timedef/ar_JO.UTF-8.src
+ src/freebsd-src/share/timedef/ar_MA.UTF-8.src
+ src/freebsd-src/share/timedef/ar_SA.UTF-8.src
+ src/freebsd-src/share/timedef/be_BY.CP1131.src
+ src/freebsd-src/share/timedef/be_BY.CP1251.src
+ src/freebsd-src/share/timedef/be_BY.ISO8859-5.src
+ src/freebsd-src/share/timedef/be_BY.UTF-8.src
+ src/freebsd-src/share/timedef/bg_BG.CP1251.src
+ src/freebsd-src/share/timedef/bg_BG.UTF-8.src
+ src/freebsd-src/share/timedef/ca_IT.ISO8859-15.src
+ src/freebsd-src/share/timedef/ca_IT.UTF-8.src
+ src/freebsd-src/share/timedef/cs_CZ.ISO8859-2.src
+ src/freebsd-src/share/timedef/cs_CZ.UTF-8.src
+ src/freebsd-src/share/timedef/da_DK.ISO8859-15.src
+ src/freebsd-src/share/timedef/da_DK.UTF-8.src
+ src/freebsd-src/share/timedef/de_AT.ISO8859-15.src
+ src/freebsd-src/share/timedef/de_AT.UTF-8.src
+ src/freebsd-src/share/timedef/de_DE.ISO8859-15.src
+ src/freebsd-src/share/timedef/de_DE.UTF-8.src
+ src/freebsd-src/share/timedef/el_GR.ISO8859-7.src
+ src/freebsd-src/share/timedef/el_GR.UTF-8.src
+ src/freebsd-src/share/timedef/en_CA.UTF-8.src
+ src/freebsd-src/share/timedef/en_GB.UTF-8.src
+ src/freebsd-src/share/timedef/en_IE.UTF-8.src
+ src/freebsd-src/share/timedef/en_PH.UTF-8.src
+ src/freebsd-src/share/timedef/en_SG.UTF-8.src
+ src/freebsd-src/share/timedef/en_US.UTF-8.src
+ src/freebsd-src/share/timedef/en_ZA.UTF-8.src
+ src/freebsd-src/share/timedef/es_AR.ISO8859-1.src
+ src/freebsd-src/share/timedef/es_CR.UTF-8.src
+ src/freebsd-src/share/timedef/es_ES.ISO8859-15.src
+ src/freebsd-src/share/timedef/es_ES.UTF-8.src
+ src/freebsd-src/share/timedef/es_MX.ISO8859-1.src
+ src/freebsd-src/share/timedef/es_MX.UTF-8.src
+ src/freebsd-src/share/timedef/et_EE.ISO8859-15.src
+ src/freebsd-src/share/timedef/et_EE.UTF-8.src
+ src/freebsd-src/share/timedef/eu_ES.UTF-8.src
+ src/freebsd-src/share/timedef/fa_AF.UTF-8.src
+ src/freebsd-src/share/timedef/fa_IR.UTF-8.src
+ src/freebsd-src/share/timedef/fi_FI.ISO8859-15.src
+ src/freebsd-src/share/timedef/fi_FI.UTF-8.src
+ src/freebsd-src/share/timedef/fr_BE.ISO8859-15.src
+ src/freebsd-src/share/timedef/fr_BE.UTF-8.src
+ src/freebsd-src/share/timedef/fr_CA.ISO8859-15.src
+ src/freebsd-src/share/timedef/fr_CA.UTF-8.src
+ src/freebsd-src/share/timedef/fr_CH.ISO8859-15.src
+ src/freebsd-src/share/timedef/fr_CH.UTF-8.src
+ src/freebsd-src/share/timedef/fr_FR.ISO8859-15.src
+ src/freebsd-src/share/timedef/fr_FR.UTF-8.src
+ src/freebsd-src/share/timedef/ga_IE.UTF-8.src
+ src/freebsd-src/share/timedef/he_IL.UTF-8.src
+ src/freebsd-src/share/timedef/hi_IN.UTF-8.src
+ src/freebsd-src/share/timedef/hr_HR.ISO8859-2.src
+ src/freebsd-src/share/timedef/hr_HR.UTF-8.src
+ src/freebsd-src/share/timedef/hu_HU.ISO8859-2.src
+ src/freebsd-src/share/timedef/hu_HU.UTF-8.src
+ src/freebsd-src/share/timedef/hy_AM.ARMSCII-8.src
+ src/freebsd-src/share/timedef/hy_AM.UTF-8.src
+ src/freebsd-src/share/timedef/is_IS.ISO8859-15.src
+ src/freebsd-src/share/timedef/is_IS.UTF-8.src
+ src/freebsd-src/share/timedef/it_CH.ISO8859-15.src
+ src/freebsd-src/share/timedef/it_CH.UTF-8.src
+ src/freebsd-src/share/timedef/it_IT.ISO8859-15.src
+ src/freebsd-src/share/timedef/it_IT.UTF-8.src
+ src/freebsd-src/share/timedef/ja_JP.eucJP.src
+ src/freebsd-src/share/timedef/ja_JP.SJIS.src
+ src/freebsd-src/share/timedef/ja_JP.UTF-8.src
+ src/freebsd-src/share/timedef/kk_KZ.UTF-8.src
+ src/freebsd-src/share/timedef/ko_KR.eucKR.src
+ src/freebsd-src/share/timedef/ko_KR.UTF-8.src
+ src/freebsd-src/share/timedef/lt_LT.ISO8859-13.src
+ src/freebsd-src/share/timedef/lt_LT.UTF-8.src
+ src/freebsd-src/share/timedef/lv_LV.ISO8859-13.src
+ src/freebsd-src/share/timedef/lv_LV.UTF-8.src
+ src/freebsd-src/share/timedef/Makefile
+ src/freebsd-src/share/timedef/mn_MN.UTF-8.src
+ src/freebsd-src/share/timedef/nb_NO.ISO8859-15.src
+ src/freebsd-src/share/timedef/nb_NO.UTF-8.src
+ src/freebsd-src/share/timedef/nl_BE.UTF-8.src
+ src/freebsd-src/share/timedef/nl_NL.UTF-8.src
+ src/freebsd-src/share/timedef/nn_NO.ISO8859-15.src
+ src/freebsd-src/share/timedef/nn_NO.UTF-8.src
+ src/freebsd-src/share/timedef/pl_PL.ISO8859-2.src
+ src/freebsd-src/share/timedef/pl_PL.UTF-8.src
+ src/freebsd-src/share/timedef/pt_BR.ISO8859-1.src
+ src/freebsd-src/share/timedef/pt_BR.UTF-8.src
+ src/freebsd-src/share/timedef/pt_PT.ISO8859-15.src
+ src/freebsd-src/share/timedef/pt_PT.UTF-8.src
+ src/freebsd-src/share/timedef/ro_RO.ISO8859-2.src
+ src/freebsd-src/share/timedef/ro_RO.UTF-8.src
+ src/freebsd-src/share/timedef/ru_RU.CP1251.src
+ src/freebsd-src/share/timedef/ru_RU.CP866.src
+ src/freebsd-src/share/timedef/ru_RU.ISO8859-5.src
+ src/freebsd-src/share/timedef/ru_RU.KOI8-R.src
+ src/freebsd-src/share/timedef/ru_RU.UTF-8.src
+ src/freebsd-src/share/timedef/se_FI.UTF-8.src
+ src/freebsd-src/share/timedef/se_NO.UTF-8.src
+ src/freebsd-src/share/timedef/sk_SK.ISO8859-2.src
+ src/freebsd-src/share/timedef/sk_SK.UTF-8.src
+ src/freebsd-src/share/timedef/sl_SI.ISO8859-2.src
+ src/freebsd-src/share/timedef/sl_SI.UTF-8.src
+ src/freebsd-src/share/timedef/sr_RS.ISO8859-2.src
+ src/freebsd-src/share/timedef/sr_RS.ISO8859-5.src
+ src/freebsd-src/share/timedef/sr_RS.UTF-8@latin.src
+ src/freebsd-src/share/timedef/sr_RS.UTF-8.src
+ src/freebsd-src/share/timedef/sv_FI.ISO8859-15.src
+ src/freebsd-src/share/timedef/sv_FI.UTF-8.src
+ src/freebsd-src/share/timedef/sv_SE.ISO8859-15.src
+ src/freebsd-src/share/timedef/sv_SE.UTF-8.src
+ src/freebsd-src/share/timedef/tr_TR.ISO8859-9.src
+ src/freebsd-src/share/timedef/tr_TR.UTF-8.src
+ src/freebsd-src/share/timedef/uk_UA.CP1251.src
+ src/freebsd-src/share/timedef/uk_UA.ISO8859-5.src
+ src/freebsd-src/share/timedef/uk_UA.KOI8-U.src
+ src/freebsd-src/share/timedef/uk_UA.UTF-8.src
+ src/freebsd-src/share/timedef/zh_CN.eucCN.src
+ src/freebsd-src/share/timedef/zh_CN.GB2312.src
+ src/freebsd-src/share/timedef/zh_CN.GBK.src
+ src/freebsd-src/share/timedef/zh_CN.UTF-8.src
+ src/freebsd-src/share/timedef/zh_HK.UTF-8.src
+ src/freebsd-src/share/timedef/zh_TW.Big5.src
+ src/freebsd-src/share/timedef/zh_TW.UTF-8.src
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ARMSCII-8
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.Big5
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.CP1131
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.CP1251
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.CP866
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.eucCN
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.eucJP
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.eucKR
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.GB18030
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.GB2312
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.GBK
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-1
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-13
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-15
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-2
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-5
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-7
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.ISO8859-9
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.KOI8-R
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.KOI8-U
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.SJIS
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.US-ASCII
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.UTF-8
+ src/freebsd-src/tools/tools/locale/etc/final-maps/widths.txt
+
+Files: *
+Copyright: 2026 The Blueberry Pie OS Authors
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/charmap.c
+ src/adv_cmds/localedef/collate.c
+ src/adv_cmds/localedef/localedef.h
+ src/adv_cmds/localedef/messages.c
+ src/adv_cmds/localedef/numeric.c
+ src/adv_cmds/localedef/time.c
+ src/adv_cmds/localedef/wide.c
+Copyright: 2010-2011, 2018 Nexenta Systems, Inc.
+ 2012 Garrett D'Amore <garrett@damore.org>
+ 2015 John Marino <draco@marino.st>
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/ctype.c
+ src/adv_cmds/localedef/localedef.c
+ src/adv_cmds/localedef/monetary.c
+ src/adv_cmds/localedef/parser.y
+ src/adv_cmds/localedef/scanner.c
+Copyright: 2010, 2018 Nexenta Systems, Inc.
+ 2012 Garrett D'Amore <garrett@damore.org>
+ 2015 John Marino <draco@marino.st>
+ 2024-2025 Apple Inc.
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/libc/lmessages.h
+ src/adv_cmds/localedef/libc/lmonetary.h
+ src/adv_cmds/localedef/libc/lnumeric.h
+ src/adv_cmds/localedef/libc/timelocal.h
+Copyright: 2000-2001 Alexey Zelkin <phantom@FreeBSD.org>
+ 1997-2002 FreeBSD Project
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/libc/runefile.h
+Copyright: 2005 Ruslan Ermilov
+ 2008, 2024 Apple Inc.
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/sys/*
+Copyright: 2002 Niels Provos <provos@citi.umich.edu>
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/libc/collate.h
+Copyright: 1995 Alex Tatmanjants <alex@elvisti.kiev.ua> at Electronni Visti IA, Kiev, Ukraine
+ 2003, 2007-2008, 2024 Apple Inc.
+License: BSD-2-Clause
+
+Files: src/adv_cmds/localedef/libc/setlocale.h
+Copyright: 1997 Andrey A. Chernov, Moscow, Russia
+License: BSD-2-Clause
+
+Files: src/freebsd-src/COPYRIGHT
+Copyright: 1992-2025 The FreeBSD Project
+ 1979-1980, 1983, 1986, 1988-1989, 1991-1994 The Regents of the University of California
+License: BSD-2-Clause AND BSD-4-Clause-UC
+
+Files: debian/build/obj/locale/*/LC_MESSAGES/LC_MESSAGES
+ debian/build/obj/locale/*/LC_TIME
+ src/freebsd-src/tools/tools/locale/etc/final-maps/*
+Copyright: 1991-2025 Unicode, Inc.
+ 1992-2025 The FreeBSD Project
+License: Unicode-3.0 AND BSD-2-Clause
+
+Files: debian/build/obj/locale/*/LC_MONETARY
+ debian/build/obj/locale/*/LC_NUMERIC
+ src/freebsd-src/share/*/*.src
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.UTF-8
+Copyright: 1991-2025 Unicode, Inc.
+License: Unicode-3.0
+
+Files: src/freebsd-src/tools/tools/locale/etc/final-maps/widths.txt
+Copyright: 1991-2025 Unicode, Inc.
+ 2014-2021 Steven G. Johnson, Jiahao Chen, Tony Kelman, Jonas Fonseca, and other contributors listed in the git history
+ 2009, 2013 Public Software Group e. V., Berlin, Germany
+License: Unicode-3.0 AND MIT
+
+Files: src/freebsd-src/share/colldef/*.src
+Copyright: 1991-2018 Unicode, Inc.
+License: Unicode-3.0
+
+Files: src/freebsd-src/share/msgdef/nn_NO.ISO8859-15.src
+ src/freebsd-src/share/msgdef/sl_SI.ISO8859-2.src
+ src/freebsd-src/share/timedef/ca_IT.ISO8859-15.src
+ src/freebsd-src/share/timedef/de_AT.ISO8859-15.src
+ src/freebsd-src/share/timedef/de_AT.UTF-8.src
+ src/freebsd-src/share/timedef/de_DE.ISO8859-15.src
+ src/freebsd-src/share/timedef/de_DE.UTF-8.src
+Copyright: 1991-2025 Unicode, Inc.
+ 1992-2025 The FreeBSD Project
+License: Unicode-3.0 AND BSD-2-Clause
+
+Files: src/freebsd-src/share/*/Makefile
+ src/freebsd-src/share/timedef/fa_AF.UTF-8.src
+ src/freebsd-src/share/timedef/fa_IR.UTF-8.src
+ src/freebsd-src/share/timedef/ga_IE.UTF-8.src
+Copyright: 1992-2025 The FreeBSD Project
+License: BSD-2-Clause
+
+Files: src/freebsd-src/tools/tools/locale/etc/final-maps/map.Big5
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.GB18030
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.GB2312
+ src/freebsd-src/tools/tools/locale/etc/final-maps/map.eucCN
+Copyright: 1991-2011 Unicode, Inc.
+License: LicenseRef-Unicode-DFS-2011
+
+Files: debian/build/obj/locale/*/LC_COLLATE
+Copyright: 1991-2025 Unicode, Inc.
+ 1992-2025 The FreeBSD Project
+License: Unicode-3.0 AND LicenseRef-Unicode-DFS-2011 AND BSD-2-Clause
+
+Files: debian/build/obj/locale/*/LC_CTYPE
+Copyright: 1991-2025 Unicode, Inc.
+ 1992-2025 The FreeBSD Project
+ 2014-2021 Steven G. Johnson, Jiahao Chen, Tony Kelman, Jonas Fonseca, and other contributors listed in the git history
+ 2009, 2013 Public Software Group e. V., Berlin, Germany
+License: Unicode-3.0 AND LicenseRef-Unicode-DFS-2011 AND BSD-2-Clause AND MIT
+
+License: BSD-2-Clause
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions are met:
+ .
+ 1. Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+ .
+ 2. Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+ FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+License: BSD-4-Clause-UC
+ Redistribution and use in source and binary forms, with or without
+ modification, are permitted provided that the following conditions
+ are met:
+ 1. Redistributions of source code must retain the above copyright
+    notice, this list of conditions and the following disclaimer.
+ 2. Redistributions in binary form must reproduce the above copyright
+    notice, this list of conditions and the following disclaimer in the
+    documentation and/or other materials provided with the distribution.
+ 3. All advertising materials mentioning features or use of this software
+    must display the following acknowledgement:
+ This product includes software developed by the University of
+ California, Berkeley and its contributors.
+ 4. Neither the name of the University nor the names of its contributors
+    may be used to endorse or promote products derived from this software
+    without specific prior written permission.
+ .
+ THIS SOFTWARE IS PROVIDED BY THE REGENTS AND CONTRIBUTORS ``AS IS'' AND
+ ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ ARE DISCLAIMED.  IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE
+ FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+ OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+ HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+ OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ SUCH DAMAGE.
+
+License: LicenseRef-Unicode-DFS-2011
+ Copyright 1991-2011 Unicode, Inc. All rights reserved. Distributed under the Terms of Use in
+ http://www.unicode.org/copyright.html.
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a copy of the Unicode
+ data files and any associated documentation (the "Data Files") or Unicode software and any
+ associated documentation (the "Software") to deal in the Data Files or Software without
+ restriction, including without limitation the rights to use, copy, modify, merge, publish,
+ distribute, and/or sell copies of the Data Files or Software, and to permit persons to whom
+ the Data Files or Software are furnished to do so, provided that (a) the above copyright
+ notice(s) and this permission notice appear with all copies of the Data Files or Software,
+ (b) both the above copyright notice(s) and this permission notice appear in associated
+ documentation, and (c) there is clear notice in each modified Data File or in the Software as
+ well as in the documentation associated with the Data File(s) or Software that the data or
+ software has been modified.
+ .
+ THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+ PARTICULAR PURPOSE AND NONINFRINGEMENT OF THIRD PARTY RIGHTS. IN NO EVENT SHALL THE COPYRIGHT
+ HOLDER OR HOLDERS INCLUDED IN THIS NOTICE BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR
+ CONSEQUENTIAL DAMAGES, OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+ WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
+ CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA FILES OR SOFTWARE.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of this software and associated documentation files (the "Software"),
+ to deal in the Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, sublicense,
+ and/or sell copies of the Software, and to permit persons to whom the
+ Software is furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+ FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+ DEALINGS IN THE SOFTWARE.
+
+License: Unicode-3.0
+ UNICODE LICENSE V3
+ .
+ COPYRIGHT AND PERMISSION NOTICE
+ .
+ Copyright © 1991-2025 Unicode, Inc.
+ .
+ NOTICE TO USER: Carefully read the following legal agreement. BY
+ DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
+ SOFTWARE, YOU UNEQUIVOCALLY ACCEPT, AND AGREE TO BE BOUND BY, ALL OF THE
+ TERMS AND CONDITIONS OF THIS AGREEMENT. IF YOU DO NOT AGREE, DO NOT
+ DOWNLOAD, INSTALL, COPY, DISTRIBUTE OR USE THE DATA FILES OR SOFTWARE.
+ .
+ Permission is hereby granted, free of charge, to any person obtaining a
+ copy of data files and any associated documentation (the "Data Files") or
+ software and any associated documentation (the "Software") to deal in the
+ Data Files or Software without restriction, including without limitation
+ the rights to use, copy, modify, merge, publish, distribute, and/or sell
+ copies of the Data Files or Software, and to permit persons to whom the
+ Data Files or Software are furnished to do so, provided that either (a)
+ this copyright and permission notice appear with all copies of the Data
+ Files or Software, or (b) this copyright and permission notice appear in
+ associated Documentation.
+ .
+ THE DATA FILES AND SOFTWARE ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+ KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF
+ THIRD PARTY RIGHTS.
+ .
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER OR HOLDERS INCLUDED IN THIS NOTICE
+ BE LIABLE FOR ANY CLAIM, OR ANY SPECIAL INDIRECT OR CONSEQUENTIAL DAMAGES,
+ OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS,
+ WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THE DATA
+ FILES OR SOFTWARE.
+ .
+ Except as contained in this notice, the name of a copyright holder shall
+ not be used in advertising or otherwise to promote the sale, use or other
+ dealings in these Data Files or Software without prior written
+ authorization of the copyright holder.

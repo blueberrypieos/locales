@@ -1,0 +1,10 @@
+locales (1) blueberry-pie-os; urgency=medium
+
+  * locales 1
+  * UTF-8 is also a name for C.UTF-8's character types.
+  * src/freebsd-src is FreeBSD's release/15.1.0-p8 tag, commit
+    3eb35a58c777061124012cd868fda7e47771c022.
+  * src/adv_cmds is adv_cmds' adv_cmds-237 tag, commit
+    6bed8737a34dbb54782a18f47dccf933a9967a12.
+
+ -- Maxwell <maxwell@blueberrypieos.com>  Tue, 08 Dec 2026 11:49:34 +0000
